@@ -16,7 +16,7 @@ I am a Civil Engineering graduate transitioning into cybersecurity, with a stron
 ## Certifications
 
 - Google Cybersecurity Professional Certificate
-- Deloitte Cybersecurity Job Simulation — Forage
+- Deloitte Cybersecurity Job Simulation (Forage)
 
 ## Cybersecurity Portfolio
 
@@ -24,6 +24,4 @@ My repositories showcase hands-on cybersecurity projects, practical investigatio
 
 Explore my pinned repositories to view my practical work.
 
-## Career Opportunities
 
-Open to entry-level SOC Analyst, Cybersecurity Analyst, and Security Operations opportunities.
